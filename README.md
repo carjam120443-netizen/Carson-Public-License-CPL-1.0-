@@ -1,6 +1,6 @@
 # Carson Public License (CPL)
 
-The Carson Public License is available in two versions. **You may choose either version** when using this project. They have different rules, so read the version you choose.
+The Carson Public License is available in three versions. **You may choose one version** when using a project that offers a choice. Each version has different terms, so read the applicable license before using or distributing the software.
 
 ## Choose your license
 
@@ -8,35 +8,33 @@ The Carson Public License is available in two versions. **You may choose either 
 |---|---|---|
 | [CPL 1.0](./LICENSE) | Permissive | Keep the notices, credit Carson Poole when distributing modified versions, and identify your changes. |
 | [CPL 2.0](./LICENSE-CPL-2.0) | Copyleft | If you distribute modified versions, keep them under CPL 2.0 and provide the corresponding source code. Attribution is also required. |
+| [CPL 3.0](./LICENSE-CPL-3.0) | Creator-controlled redistribution | Credit the original creator, preserve copyright notices, follow the creator's listed price, and follow the documentation and copyright-year rules. **Draft version 0.3.** |
 
-You do not have to comply with both versions at once. Choose one license for the copy of the project you receive. If you choose CPL 2.0, its copyleft and source-code requirements apply to distributions of that copy and derivative works covered by the license.
+You do not have to comply with all three versions at once. The license accompanying a particular copy of software determines which version applies. Do not assume that a project offering multiple versions automatically lets you relicense copies already received under a different version.
 
-## What both versions allow
+## What the versions allow
 
-Depending on the version you choose, you may:
+Depending on the version you choose, you may be able to:
 
-- Use the software for personal or commercial purposes.
-- Study and modify the source code.
-- Fork the project and create your own version.
+- Use software for personal or commercial purposes.
+- Study and modify source code.
+- Fork a project and create your own version.
 - Distribute copies, subject to the chosen version's conditions.
 
-## Attribution required by both versions
+## Attribution
 
-When distributing a modified version, you must give clear and reasonably visible credit to the original project and its creator, Carson Poole, and identify your changes.
-
-A suitable attribution is:
-
-> Based on the original project by Carson Poole. Modified by [your name or organization].
-
-Do not claim that you created the original project, remove its copyright or license notices, or present a modified version as the unmodified original.
+CPL 1.0, 2.0, and 3.0 each contain attribution or notice-preservation requirements. Check the exact license text for the requirements that apply to your version.
 
 ## The license texts
 
 - **CPL 1.0:** [Read the LICENSE file](./LICENSE)
 - **CPL 2.0:** [Read the LICENSE-CPL-2.0 file](./LICENSE-CPL-2.0)
+- **CPL 3.0:** [Read the LICENSE-CPL-3.0 file](./LICENSE-CPL-3.0)
 
 ## About CPL
 
-These are independently written license texts. CPL 1.0 is permissive; CPL 2.0 uses a copyleft approach inspired by the general principles of the GNU General Public License version 2. Neither text is the MIT License or the GNU GPL, and neither is currently an OSI-approved license.
+These are independently written custom license texts. CPL 1.0 is permissive; CPL 2.0 uses a copyleft approach inspired by general GPL-style principles; CPL 3.0 is a draft with creator-controlled redistribution pricing and additional requirements.
 
-The license texts are not legal advice. Custom licenses can create compatibility and interpretation issues; consider getting legal review before using them for important projects.
+**CPL 3.0's restriction on redistribution pricing is likely incompatible with the Open Source Definition.** None of these license texts should be described as OSI-approved unless and until the OSI has formally approved the specific version.
+
+Custom licenses can create compatibility and interpretation issues. These drafts are not legal advice and have not been reviewed by a lawyer. Consider legal review before relying on them for important projects.
