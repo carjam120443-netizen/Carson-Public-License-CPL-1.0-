@@ -9,8 +9,25 @@ to use, reproduce, copy, modify, merge, publish, distribute, sublicense,
 and/or sell copies of the Software, and to permit persons to whom the Software
 is furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+2. If you distribute a modified version of the Software, you must give clear
+   and reasonably visible credit to the original project and its creator,
+   Carson Poole. An attribution such as "Based on the original project by
+   Carson Poole" satisfies this requirement.
+
+3. If you distribute a modified version, you must clearly identify that you
+   made changes. This may be done in the README, documentation, or release
+   notes accompanying the modified version.
+
+You may not remove or obscure the original copyright or license notices, claim
+that you created the original project when you did not, or present a modified
+version as the unmodified original.
+
+These attribution and change-identification requirements apply when you
+distribute the Software or a modified version. They do not require you to
+publish or disclose modifications that you keep private.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
