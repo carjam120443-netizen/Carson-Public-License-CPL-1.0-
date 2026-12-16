@@ -1,0 +1,84 @@
+Carson Public License (CPL) 2.0
+
+Copyright (c) 2026 Carson Poole
+
+TERMS AND CONDITIONS
+
+1. GRANT OF RIGHTS
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and its associated source code and documentation (the
+"Software"), to use, study, modify, and redistribute the Software, subject to
+the conditions in this license. You may distribute the Software commercially
+or non-commercially and may charge a fee for providing copies or services.
+
+2. SOURCE CODE
+
+"Source Code" means the preferred form of the Software for making
+modifications.
+
+When you distribute the Software, whether in source-code or executable form,
+you must make the complete corresponding Source Code available under this
+license. If you distribute an executable, you must provide the Source Code
+with it or provide a clear, practical way for recipients to obtain the
+corresponding Source Code at no additional charge.
+
+The Source Code must include the files needed to build and modify the
+distributed version, including your modifications. It may exclude generally
+available system components and standard tools that are not part of the
+Software itself.
+
+3. COPyleft REQUIREMENT
+
+If you distribute the Software or a work based on it, you must license the
+entire covered work under this Carson Public License (CPL) 2.0. You must
+include a copy of this license with the distribution.
+
+You may not add terms that restrict recipients from exercising the rights
+granted by this license. You may not impose a fee or additional permission
+requirement for recipients to obtain the rights granted by this license.
+
+This section does not change the license of a separate work that is merely
+aggregated with the Software on the same storage medium and is not based on
+the Software.
+
+4. ATTRIBUTION AND CHANGES
+
+You must preserve the original copyright and license notices.
+
+If you distribute a modified version, you must give clear and reasonably
+visible credit to the original project and its creator, Carson Poole. An
+attribution such as "Based on the original project by Carson Poole" satisfies
+the creator-credit requirement.
+
+You must also clearly identify that you changed the Software. This may be
+done in the README, documentation, or release notes accompanying your
+modified version. You may not claim that you created the original project or
+present your modified version as the unmodified original.
+
+5. PRIVATE MODIFICATIONS
+
+You may modify and use the Software privately without publishing your
+modifications or making their Source Code available to others. The source
+availability and copyleft requirements in this license apply when you
+distribute the Software or a work based on it. Merely running the Software
+over a network does not, by itself, require you to publish your modifications.
+
+6. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+7. ACCEPTANCE
+
+By modifying or distributing the Software or a work based on it, you indicate
+your acceptance of the terms of this license. If you do not agree to these
+terms, you may not distribute the Software or works based on it under this
+license.
+
+END OF TERMS AND CONDITIONS
