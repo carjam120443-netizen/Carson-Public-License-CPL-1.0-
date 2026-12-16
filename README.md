@@ -1,53 +1,42 @@
-# Carson Public License (CPL) 1.0
+# Carson Public License (CPL)
 
-A simple, permissive license for sharing software, with an attribution requirement for distributed modifications.
+The Carson Public License is available in two versions. **You may choose either version** when using this project. They have different rules, so read the version you choose.
 
-The Carson Public License lets people use, study, modify, and redistribute software released under it, including for commercial purposes. You can fork a project and make changes, but if you distribute your modified version, you must give clear credit to the original creator and identify your changes.
+## Choose your license
 
-## What you are allowed to do
+| Version | License style | Main requirement |
+|---|---|---|
+| [CPL 1.0](./LICENSE) | Permissive | Keep the notices, credit Carson Poole when distributing modified versions, and identify your changes. |
+| [CPL 2.0](./LICENSE-CPL-2.0) | Copyleft | If you distribute modified versions, keep them under CPL 2.0 and provide the corresponding source code. Attribution is also required. |
 
-You may, without paying a fee or asking for additional permission:
+You do not have to comply with both versions at once. Choose one license for the copy of the project you receive. If you choose CPL 2.0, its copyleft and source-code requirements apply to distributions of that copy and derivative works covered by the license.
+
+## What both versions allow
+
+Depending on the version you choose, you may:
 
 - Use the software for personal or commercial purposes.
-- Copy and modify the software.
+- Study and modify the source code.
 - Fork the project and create your own version.
-- Merge it with other projects.
-- Publish and distribute original or modified copies.
-- Sublicense and sell copies of the software.
-- Permit others to do the same.
+- Distribute copies, subject to the chosen version's conditions.
 
-## What you cannot do
+## Attribution required by both versions
 
-You may not:
+When distributing a modified version, you must give clear and reasonably visible credit to the original project and its creator, Carson Poole, and identify your changes.
 
-- Remove or hide the original copyright notice or license notice.
-- Claim that you created the original project when you did not.
-- Distribute a modified version without giving clear credit to the original creator, Carson Poole.
-- Present your modified version as the unmodified original project.
+A suitable attribution is:
 
-## Conditions
+> Based on the original project by Carson Poole. Modified by [your name or organization].
 
-When you distribute copies or substantial portions of the software, you must:
+Do not claim that you created the original project, remove its copyright or license notices, or present a modified version as the unmodified original.
 
-1. Include the copyright notice and the permission notice from the accompanying `LICENSE` file.
-2. If you distribute a modified version, include a clear attribution to the original project and its creator, Carson Poole. A suitable attribution is: "Based on the original project by Carson Poole."
-3. Clearly identify that you made changes, for example in your README, documentation, or release notes.
+## The license texts
 
-The attribution and change notices must be reasonably visible in the distributed version's documentation or other customary project credits. You do not have to publish or disclose private modifications that you do not distribute.
+- **CPL 1.0:** [Read the LICENSE file](./LICENSE)
+- **CPL 2.0:** [Read the LICENSE-CPL-2.0 file](./LICENSE-CPL-2.0)
 
-## No warranty
+## About CPL
 
-The software is provided "as is", without warranty of any kind. The authors and copyright holders are not liable for claims, damages, or other liability arising from the software or its use, to the fullest extent permitted by law.
+These are independently written license texts. CPL 1.0 is permissive; CPL 2.0 uses a copyleft approach inspired by the general principles of the GNU General Public License version 2. Neither text is the MIT License or the GNU GPL, and neither is currently an OSI-approved license.
 
-## The license
-
-The complete license text is in the [LICENSE](./LICENSE) file.
-
-**License:** Carson Public License 1.0 (CPL-1.0)  
-**Copyright:** © 2026 Carson Poole
-
-## About this project
-
-CPL-1.0 is an independently written, permissive software license. It is inspired by the simple permission-and-notice approach used by permissive licenses, but it is its own text. It is not the MIT License and is not currently an OSI-approved license.
-
-If you have questions or suggestions, open an issue in this repository.
+The license texts are not legal advice. Custom licenses can create compatibility and interpretation issues; consider getting legal review before using them for important projects.
